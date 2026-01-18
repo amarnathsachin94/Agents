@@ -1,0 +1,194 @@
+[
+  {
+    "id": "style-001",
+    "category": "Style",
+    "style_tags": ["Minimal"],
+    "color_tags": ["Warm neutrals"],
+    "room_tags": ["Living"],
+    "url_placeholder": "https://placehold.co/600x400?text=Minimal+Living"
+  },
+  {
+    "id": "style-002",
+    "category": "Style",
+    "style_tags": ["Japandi"],
+    "color_tags": ["Earthy"],
+    "room_tags": ["Bedroom"],
+    "url_placeholder": "https://placehold.co/600x400?text=Japandi+Bedroom"
+  },
+  {
+    "id": "style-003",
+    "category": "Style",
+    "style_tags": ["Scandinavian"],
+    "color_tags": ["Cool neutrals"],
+    "room_tags": ["Dining"],
+    "url_placeholder": "https://placehold.co/600x400?text=Scandinavian+Dining"
+  },
+  {
+    "id": "style-004",
+    "category": "Style",
+    "style_tags": ["Modern Luxury"],
+    "color_tags": ["Jewel tones"],
+    "room_tags": ["Living"],
+    "url_placeholder": "https://placehold.co/600x400?text=Modern+Luxury"
+  },
+  {
+    "id": "style-005",
+    "category": "Style",
+    "style_tags": ["Mid-century"],
+    "color_tags": ["Warm neutrals"],
+    "room_tags": ["Living"],
+    "url_placeholder": "https://placehold.co/600x400?text=Mid-century"
+  },
+  {
+    "id": "style-006",
+    "category": "Style",
+    "style_tags": ["Industrial"],
+    "color_tags": ["Monochrome"],
+    "room_tags": ["Kitchen"],
+    "url_placeholder": "https://placehold.co/600x400?text=Industrial+Kitchen"
+  },
+  {
+    "id": "style-007",
+    "category": "Style",
+    "style_tags": ["Classic / Neo-classical"],
+    "color_tags": ["Warm neutrals"],
+    "room_tags": ["Living"],
+    "url_placeholder": "https://placehold.co/600x400?text=Classic+Living"
+  },
+  {
+    "id": "style-008",
+    "category": "Style",
+    "style_tags": ["Art Deco"],
+    "color_tags": ["High contrast"],
+    "room_tags": ["Dining"],
+    "url_placeholder": "https://placehold.co/600x400?text=Art+Deco+Dining"
+  },
+  {
+    "id": "style-009",
+    "category": "Style",
+    "style_tags": ["Boho"],
+    "color_tags": ["Pastels"],
+    "room_tags": ["Living"],
+    "url_placeholder": "https://placehold.co/600x400?text=Boho+Living"
+  },
+  {
+    "id": "style-010",
+    "category": "Style",
+    "style_tags": ["Rustic"],
+    "color_tags": ["Earthy"],
+    "room_tags": ["Dining"],
+    "url_placeholder": "https://placehold.co/600x400?text=Rustic+Dining"
+  },
+  {
+    "id": "style-011",
+    "category": "Style",
+    "style_tags": ["Wabi-sabi"],
+    "color_tags": ["Earthy"],
+    "room_tags": ["Living"],
+    "url_placeholder": "https://placehold.co/600x400?text=Wabi-sabi"
+  },
+  {
+    "id": "style-012",
+    "category": "Style",
+    "style_tags": ["Coastal"],
+    "color_tags": ["Pastels"],
+    "room_tags": ["Bedroom"],
+    "url_placeholder": "https://placehold.co/600x400?text=Coastal+Bedroom"
+  },
+  {
+    "id": "style-013",
+    "category": "Elements",
+    "style_tags": ["Kitchens"],
+    "color_tags": ["Warm neutrals"],
+    "room_tags": ["Kitchen"],
+    "url_placeholder": "https://placehold.co/600x400?text=Kitchen+Elements"
+  },
+  {
+    "id": "style-014",
+    "category": "Elements",
+    "style_tags": ["Lighting"],
+    "color_tags": ["High contrast"],
+    "room_tags": ["Lighting"],
+    "url_placeholder": "https://placehold.co/600x400?text=Lighting+Details"
+  },
+  {
+    "id": "style-015",
+    "category": "Elements",
+    "style_tags": ["Wall finishes"],
+    "color_tags": ["Jewel tones"],
+    "room_tags": ["Living"],
+    "url_placeholder": "https://placehold.co/600x400?text=Wall+Finishes"
+  },
+  {
+    "id": "style-016",
+    "category": "Elements",
+    "style_tags": ["Flooring"],
+    "color_tags": ["Earthy"],
+    "room_tags": ["Flooring"],
+    "url_placeholder": "https://placehold.co/600x400?text=Flooring"
+  },
+  {
+    "id": "style-017",
+    "category": "Palettes",
+    "style_tags": ["Warm neutrals"],
+    "color_tags": ["Warm neutrals"],
+    "room_tags": ["Palette"],
+    "url_placeholder": "https://placehold.co/600x400?text=Warm+Neutrals"
+  },
+  {
+    "id": "style-018",
+    "category": "Palettes",
+    "style_tags": ["Cool neutrals"],
+    "color_tags": ["Cool neutrals"],
+    "room_tags": ["Palette"],
+    "url_placeholder": "https://placehold.co/600x400?text=Cool+Neutrals"
+  },
+  {
+    "id": "style-019",
+    "category": "Palettes",
+    "style_tags": ["Earthy"],
+    "color_tags": ["Earthy"],
+    "room_tags": ["Palette"],
+    "url_placeholder": "https://placehold.co/600x400?text=Earthy+Palette"
+  },
+  {
+    "id": "style-020",
+    "category": "Palettes",
+    "style_tags": ["Monochrome"],
+    "color_tags": ["Monochrome"],
+    "room_tags": ["Palette"],
+    "url_placeholder": "https://placehold.co/600x400?text=Monochrome"
+  },
+  {
+    "id": "style-021",
+    "category": "Palettes",
+    "style_tags": ["Pastels"],
+    "color_tags": ["Pastels"],
+    "room_tags": ["Palette"],
+    "url_placeholder": "https://placehold.co/600x400?text=Pastels"
+  },
+  {
+    "id": "style-022",
+    "category": "Palettes",
+    "style_tags": ["Jewel tones"],
+    "color_tags": ["Jewel tones"],
+    "room_tags": ["Palette"],
+    "url_placeholder": "https://placehold.co/600x400?text=Jewel+Tones"
+  },
+  {
+    "id": "style-023",
+    "category": "Palettes",
+    "style_tags": ["High contrast"],
+    "color_tags": ["High contrast"],
+    "room_tags": ["Palette"],
+    "url_placeholder": "https://placehold.co/600x400?text=High+Contrast"
+  },
+  {
+    "id": "style-024",
+    "category": "Elements",
+    "style_tags": ["Bedrooms"],
+    "color_tags": ["Warm neutrals"],
+    "room_tags": ["Bedrooms"],
+    "url_placeholder": "https://placehold.co/600x400?text=Bedrooms"
+  }
+]

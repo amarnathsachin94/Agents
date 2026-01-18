@@ -5,15 +5,16 @@
 
 import React from 'react'
 import ReactDOM from 'react-dom'
-import Chat from './Chat'
+import App from './App'
+import './styles.css'
 
 ReactDOM.render(
   <div style={{
-    width: '100vw',
-    height: '100vh',
+    width: '100%',
+    minHeight: '100vh',
     margin: 0,
   }}
   >
-    <Chat />
+    <App />
   </div>, document.getElementById('root')
 )
